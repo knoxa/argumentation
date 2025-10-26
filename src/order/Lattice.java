@@ -49,7 +49,7 @@ public class Lattice<E, A> {
 			
 			attr = new AttributesImpl();
 			attr.addAttribute("", "id",  "id", "Integer", String.valueOf(x));
-			ch.startElement("", "extent", "extent", attr);
+			ch.startElement("", "concept", "concept", attr);
 			
 			Set<A> attributeSet = attributes.get(x);
 			
@@ -81,7 +81,7 @@ public class Lattice<E, A> {
 				}
 			}
 						
-			ch.endElement("", "extent", "extent");
+			ch.endElement("", "concept", "concept");
 		}
 		
 		ch.startElement("", "preorder", "preorder", null);
